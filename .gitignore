@@ -187,3 +187,6 @@ src/assets/viewer/
 # Playwright test output
 test-results/
 playwright-report/
+
+# Zip archives excluded from commits.
+*.zip
